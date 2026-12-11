@@ -317,7 +317,7 @@ a:hover { color: var(--text); }
 }
 
 .prose {
-  max-width: 80ch;
+  max-width: 68ch;
   margin-left: auto;
   margin-right: auto;
 }
@@ -325,6 +325,15 @@ a:hover { color: var(--text); }
 .prose li { margin-bottom: 0.5rem; }
 .prose li::marker { color: var(--accent); }
 .center { text-align: center; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 
 .mission-quote {
   font-size: clamp(1.25rem, 2.5vw, 1.5rem);
@@ -762,7 +771,7 @@ body:has(.news-modal[open]) { overflow: hidden; }
 }
 .split h2 { text-align: left; }
 /* Without a photo, keep the text at a readable width and centered like other sections. */
-.split:not(.has-media) > div { max-width: 80ch; margin: 0 auto; }
+.split:not(.has-media) > div { max-width: 68ch; margin: 0 auto; }
 .split:not(.has-media) h2 { text-align: center; }
 @media (min-width: 800px) {
   .split.has-media { grid-template-columns: 1.4fr 1fr; }
